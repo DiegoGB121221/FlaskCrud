@@ -14,7 +14,7 @@ python app/main.py
 ### issues
 - sudo apt-get install libmysqlclient-dev
 
-### TODO
+### TO-DO
 
 * [ ] add authentication
 * [ ] form validation
