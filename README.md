@@ -1,4 +1,4 @@
-#  Small Flask CRUD App for Testing
+Small Flask CRUD App for Testing
 Screenshot
 
 ![](docs/screenshot.png)
